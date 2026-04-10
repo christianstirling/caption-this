@@ -1,7 +1,7 @@
 # GitHub for Developers
 
-- Class Date: THIS-DATE
-- Facilitator: @TEACHER-HANDLE
+- Class Date: 4/10/2026 📅
+- Facilitator: kgailloynd 🧑‍🏫
 
 ## Class Resources
 
